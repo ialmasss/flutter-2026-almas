@@ -1,0 +1,43 @@
+name: users_api
+description: Users directory - browse users, works offline with a cached list.
+publish_to: 'none'
+version: 1.0.1+2
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^9.2.2
+  package_info_plus: ^8.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+
+# Put your images in assets/icon/ and assets/splash/ BEFORE running
+#   dart run flutter_launcher_icons
+#   dart run flutter_native_splash:create
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/icon/icon.png
+  adaptive_icon_background: "#1E88E5"
+  adaptive_icon_foreground: assets/icon/icon_foreground.png
+
+flutter_native_splash:
+  color: "#1E88E5"
+  image: assets/splash/splash.png
+  android_12:
+    color: "#1E88E5"
+    image: assets/splash/splash_android12.png

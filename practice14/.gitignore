@@ -1,0 +1,19 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins-dependencies
+.packages
+build/
+.idea/
+*.iml
+
+# Secrets - practice 14
+*.jks
+*.keystore
+android/key.properties
+env/*.local.json
+
+# Obfuscation symbols are per build: keep them in releases/<version>/ outside git
+build/symbols/
+releases/*/symbols/
+app.*.symbols
+app.*.map.json
