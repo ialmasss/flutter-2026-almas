@@ -12,10 +12,8 @@ Almaty · almass11dd@gmail.com · https://github.com/ialmasss · https://www.lin
 **Users — Flutter.** Android client for a REST API with provider state management, sealed API errors,
 offline cache, secure token storage, build-time environments (`--dart-define`), 10 unit/widget tests
 and a signed, obfuscated release APK.
-[github.com/[username]/users-app](https://github.com/[username]/users-app)
 
 **Second project — e.g. Lab 2 team app — Flutter.** One sentence; every noun must be a file in the repo.
-[link]
 
 ## Skills
 **Keep (each has a file behind it):** Flutter, Dart, provider, REST with http and JSON models,
